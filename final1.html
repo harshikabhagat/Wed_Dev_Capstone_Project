@@ -1,0 +1,2731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY WEBSITE</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fintech Smart Stores | Shop Smart. Spend Smart.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    }
+
+    :root {
+    --dark: #10152c;
+    --purple: #7865f5;
+    --light-purple: #eeeaff;
+    --green: #a6f36b;
+    --text: #171a2e;
+    --gray: #777b90;
+    --white: #ffffff;
+    --background: #f8f9fd;
+    }
+
+    body{
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--background);
+    overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    }
+
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+    button {
+    font-family: inherit;
+    cursor: pointer;
+    }
+
+    input {
+    font-family: inherit;
+    }
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: rgba(255,255,255,0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #eeeef4;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo-icon {
+    height: 36px;
+    width: 36px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: white;
+    background: var(--purple);
+    font-size: 21px;
+}
+
+.logo-light {
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #666b80;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-button {
+    position: relative;
+    background: #f3f1ff;
+    border: none;
+    height: 42px;
+    width: 42px;
+    border-radius: 12px;
+    color: var(--purple);
+    display: grid;
+    place-items: center;
+}
+
+.cart-button span {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: var(--purple);
+    color: white;
+    font-size: 10px;
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.nav-cta {
+    background: var(--dark);
+    color: white;
+    padding: 13px 19px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-cta:hover {
+    background: var(--purple);
+    transform: translateY(-2px);
+}
+
+.menu-button {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 22px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 680px;
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 80% 20%, #e8e4ff 0, transparent 30%),
+        #fafaff;
+    overflow: hidden;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    border-radius: 30px;
+    background: white;
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 25px #ddd9ff50;
+    margin-bottom: 25px;
+}
+
+.live-dot {
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: #75d84b;
+    display: inline-block;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 5vw, 72px);
+    line-height: 1.12;
+    letter-spacing: -3px;
+    font-weight: 700;
+}
+
+.gradient-text {
+    background: linear-gradient(110deg, #7560ee, #b06df5, #4e9cf3);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    color: var(--gray);
+    max-width: 480px;
+    line-height: 1.8;
+    font-size: 15px;
+    margin: 25px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 15px 21px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.primary-button {
+    background: var(--purple);
+    color: white;
+    box-shadow: 0 10px 25px #7865f540;
+}
+
+.primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px #7865f560;
+}
+
+.secondary-button {
+    background: white;
+    color: var(--dark);
+    border: 1px solid #e6e5ef;
+}
+
+.secondary-button:hover {
+    border-color: var(--purple);
+    color: var(--purple);
+}
+
+.hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.trust-avatars {
+    display: flex;
+}
+
+.trust-avatars span {
+    height: 32px;
+    width: 32px;
+    border-radius: 50%;
+    background: #dcd5ff;
+    color: #5c4bd1;
+    border: 2px solid white;
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+    font-weight: 800;
+    margin-left: -5px;
+}
+
+.trust-avatars span:first-child {
+    margin-left: 0;
+}
+
+.hero-trust strong,
+.hero-trust small {
+    display: block;
+}
+
+.hero-trust strong {
+    font-size: 12px;
+}
+
+.hero-trust small {
+    font-size: 10px;
+    color: var(--gray);
+    margin-top: 3px;
+}
+
+
+/* =========================
+   HERO DASHBOARD
+========================= */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 470px;
+}
+
+.visual-glow {
+    position: absolute;
+    height: 370px;
+    width: 370px;
+    background: #c9bfff;
+    filter: blur(100px);
+    opacity: 0.45;
+}
+
+.dashboard-card {
+    width: 390px;
+    max-width: 100%;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 25px 70px #5d50aa20;
+    animation: float 5s ease-in-out infinite;
+}
+
+.dashboard-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small-label {
+    font-size: 9px;
+    color: #999bae;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.dashboard-top h3 {
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.wallet-icon {
+    height: 40px;
+    width: 40px;
+    background: #f0edff;
+    color: var(--purple);
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+}
+
+.balance-card {
+    background: linear-gradient(120deg, #7560ec, #a27aef);
+    color: white;
+    padding: 23px;
+    border-radius: 16px;
+    margin-top: 25px;
+}
+
+.balance-card > span {
+    font-size: 11px;
+    opacity: 0.85;
+}
+
+.balance-card h2 {
+    font-size: 35px;
+    margin: 10px 0 20px;
+}
+
+.balance-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+}
+
+.progress-track {
+    height: 6px;
+    background: #ffffff45;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 65%;
+    background: var(--green);
+    border-radius: 10px;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.mini-stat {
+    padding: 15px;
+    border: 1px solid #eeeeF5;
+    border-radius: 14px;
+}
+
+.stat-icon {
+    height: 30px;
+    width: 30px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 10px;
+}
+
+.green {
+    background: #e7f8dc;
+    color: #55a82c;
+}
+
+.purple {
+    background: #eeeaff;
+    color: var(--purple);
+}
+
+.mini-stat span {
+    display: block;
+    font-size: 10px;
+    color: var(--gray);
+}
+
+.mini-stat h3 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.mini-stat small {
+    font-size: 9px;
+    color: #999;
+}
+
+.smart-tip {
+    display: flex;
+    gap: 12px;
+    background: #f6f4ff;
+    padding: 15px;
+    margin-top: 17px;
+    border-radius: 13px;
+}
+
+.tip-icon {
+    color: var(--purple);
+    font-size: 22px;
+}
+
+.smart-tip strong {
+    font-size: 11px;
+}
+
+.smart-tip p {
+    font-size: 10px;
+    color: var(--gray);
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    background: white;
+    box-shadow: 0 12px 35px #33333315;
+    padding: 14px 17px;
+    border-radius: 13px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card strong {
+    font-size: 10px;
+}
+
+.floating-card small {
+    font-size: 9px;
+    color: var(--gray);
+    margin-top: 3px;
+}
+
+.floating-one {
+    top: 55px;
+    right: -10px;
+}
+
+.floating-one > span {
+    font-size: 22px;
+    color: #f2a63b;
+}
+
+.floating-two {
+    bottom: 45px;
+    left: -30px;
+    color: #5aa73c;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =========================
+   STATS STRIP
+========================= */
+
+.stats-strip {
+    background: var(--dark);
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 35px 8%;
+    gap: 20px;
+}
+
+.stat-item {
+    text-align: center;
+    border-right: 1px solid #ffffff20;
+}
+
+.stat-item:last-child {
+    border: none;
+}
+
+.stat-item h2 {
+    font-size: 28px;
+    color: var(--green);
+}
+
+.stat-item p {
+    color: #b5b8cc;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+
+/* =========================
+   GENERAL SECTION
+========================= */
+
+.section {
+    padding: 105px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.section-heading h2,
+.calculator-info h2,
+.split-info h2,
+.negotiator-heading h2,
+.scan-content h2,
+.about-card h2 {
+    font-size: clamp(35px, 4vw, 49px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin-top: 15px;
+}
+
+.section-heading p {
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    border: 1px solid #eeeeF5;
+    min-height: 300px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 45px #3d327315;
+}
+
+.feature-icon {
+    height: 50px;
+    width: 50px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 25px;
+}
+
+.purple-bg {
+    background: #eeeaff;
+    color: #7560ed;
+}
+
+.green-bg {
+    background: #e8f8dd;
+    color: #64ad42;
+}
+
+.orange-bg {
+    background: #fff1df;
+    color: #e99b3c;
+}
+
+.feature-number {
+    display: block;
+    color: #a1a2b3;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.feature-card p {
+    font-size: 12px;
+    color: var(--gray);
+    max-width: 300px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.feature-card a {
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.feature-decoration {
+    position: absolute;
+    font-size: 180px;
+    color: #f5f2ff;
+    right: 20px;
+    bottom: -55px;
+    font-weight: 800;
+}
+
+.feature-dark {
+    background: var(--dark);
+    color: white;
+}
+
+.feature-dark p {
+    color: #aeb2c9;
+}
+
+.feature-dark a {
+    color: var(--green);
+}
+
+.dark-icon {
+    background: #ffffff15;
+    color: var(--green);
+}
+
+.dark-decoration {
+    position: absolute;
+    right: 20px;
+    bottom: -40px;
+    font-size: 150px;
+    color: #ffffff08;
+    font-weight: 800;
+}
+
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator-section {
+    background: #f0efff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.calculator-info > p,
+.split-info > p,
+.scan-content > p {
+    color: var(--gray);
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 20px;
+    max-width: 460px;
+}
+
+.calculator-points {
+    margin-top: 30px;
+    display: grid;
+    gap: 17px;
+}
+
+.calculator-points div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.calculator-points i {
+    color: #67b947;
+    height: 18px;
+}
+
+.calculator-box {
+    background: white;
+    border-radius: 22px;
+    padding: 30px;
+    box-shadow: 0 20px 55px #7263bd15;
+}
+
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.calculator-header h3 {
+    font-size: 22px;
+    margin-top: 7px;
+}
+
+.calculator-icon {
+    height: 45px;
+    width: 45px;
+    border-radius: 13px;
+    background: #f0edff;
+    color: var(--purple);
+    display: grid;
+    place-items: center;
+}
+
+.calculator-box label,
+.split-calculator label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin: 18px 0 9px;
+}
+
+.calculator-box input,
+.split-calculator input,
+.scan-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8e8f0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--purple) !important;
+    box-shadow: 0 0 0 3px #7865f515;
+}
+
+.calculate-button,
+.split-calculator button {
+    width: 100%;
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 22px;
+    font-weight: 700;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.calculate-button:hover,
+.split-calculator button:hover {
+    background: var(--dark);
+}
+
+.calculator-result {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    background: #f7f6ff;
+}
+
+.result-icon {
+    font-size: 25px;
+    color: var(--purple);
+}
+
+.calculator-result h3 {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.calculator-result p {
+    color: var(--gray);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   SMART STORE
+========================= */
+
+.store-section {
+    background: white;
+}
+
+.store-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.store-heading h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin-top: 12px;
+    letter-spacing: -1.5px;
+}
+
+.store-heading p {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.store-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--purple);
+    background: #f2efff;
+    padding: 12px 16px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #eeeeF3;
+    border-radius: 17px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px #33333312;
+}
+
+.product-image {
+    height: 180px;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.product-purple {
+    background: #eeeaff;
+}
+
+.product-green {
+    background: #e9f7e4;
+}
+
+.product-orange {
+    background: #fff0df;
+}
+
+.product-blue {
+    background: #e4f0ff;
+}
+
+.product-emoji {
+    font-size: 75px;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-emoji {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.product-tag {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: white;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 8px;
+    font-weight: 800;
+    color: var(--purple);
+}
+
+.product-details {
+    padding: 18px;
+}
+
+.product-category {
+    font-size: 8px;
+    color: #a2a3b2;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.product-details h3 {
+    font-size: 14px;
+    margin: 8px 0 13px;
+}
+
+.product-price {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+}
+
+.product-price strong {
+    font-size: 17px;
+}
+
+.product-price del {
+    font-size: 10px;
+    color: #a1a1ad;
+}
+
+.product-details button {
+    width: 100%;
+    margin-top: 17px;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #f1efff;
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.product-details button:hover {
+    background: var(--purple);
+    color: white;
+}
+
+
+/* =========================
+   CART
+========================= */
+
+.cart-panel {
+    margin-top: 55px;
+    padding: 28px;
+    background: #f8f7ff;
+    border: 1px solid #eae7ff;
+    border-radius: 18px;
+}
+
+.cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--purple);
+}
+
+.cart-heading h3 {
+    color: var(--dark);
+    font-size: 23px;
+    margin-top: 7px;
+}
+
+.cart-heading > i {
+    height: 35px;
+    width: 35px;
+}
+
+.empty-cart {
+    padding: 25px 0;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e7e5f1;
+    font-size: 12px;
+}
+
+.cart-item strong {
+    font-size: 13px;
+}
+
+.remove-button {
+    border: none;
+    background: #ffe9e9;
+    color: #dc5555;
+    padding: 6px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    margin-left: 10px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-top: 1px solid #e7e5f1;
+    font-size: 14px;
+}
+
+.cart-total strong {
+    font-size: 22px;
+    color: var(--purple);
+}
+
+.checkout-button {
+    background: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 15px 22px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.checkout-button:hover {
+    background: var(--purple);
+}
+
+.demo-note {
+    color: #a2a3b2;
+    font-size: 9px;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   SPLIT PAYMENT
+========================= */
+
+.split-section {
+    background: #f7f7fc;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.split-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.split-card {
+    width: 350px;
+    max-width: 100%;
+    background: var(--dark);
+    color: white;
+    padding: 28px;
+    border-radius: 23px;
+    box-shadow: 0 25px 60px #1b1d3825;
+}
+
+.split-card-top {
+    display: flex;
+    justify-content: space-between;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.split-card h2 {
+    font-size: 42px;
+    margin-top: 30px;
+}
+
+.split-card > p {
+    font-size: 11px;
+    color: #aeb0c3;
+    margin-top: 4px;
+}
+
+.people-list {
+    margin-top: 30px;
+}
+
+.person {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-top: 1px solid #ffffff15;
+    font-size: 11px;
+}
+
+.person strong {
+    margin-left: auto;
+}
+
+.person-avatar {
+    height: 31px;
+    width: 31px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.avatar-one {
+    background: #bcaeff;
+}
+
+.avatar-two {
+    background: #a9ed82;
+}
+
+.avatar-three {
+    background: #ffd39e;
+}
+
+.avatar-four {
+    background: #a7d7ff;
+}
+
+.split-calculator {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 25px;
+    box-shadow: 0 12px 40px #33333308;
+}
+
+.split-result {
+    background: #f4f1ff;
+    padding: 15px;
+    border-radius: 9px;
+    margin-top: 15px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--purple);
+}
+
+
+/* =========================
+   NEGOTIATOR
+========================= */
+
+.negotiator-section {
+    background: white;
+    text-align: center;
+}
+
+.negotiator-heading {
+    max-width: 600px;
+    margin: auto;
+}
+
+.negotiator-heading p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.chat-box {
+    max-width: 570px;
+    margin: 45px auto 0;
+    background: white;
+    border-radius: 18px;
+    border: 1px solid #eaeaf1;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 20px 60px #27213d10;
+}
+
+.chat-header {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-bottom: 1px solid #eeeeF4;
+}
+
+.bot-avatar {
+    height: 43px;
+    width: 43px;
+    background: #eeeaff;
+    color: var(--purple);
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+}
+
+.chat-header strong,
+.chat-header small {
+    display: block;
+}
+
+.chat-header strong {
+    font-size: 13px;
+}
+
+.chat-header small {
+    font-size: 10px;
+    color: #7b7d8d;
+    margin-top: 5px;
+}
+
+.bot-label {
+    margin-left: auto;
+    color: var(--purple);
+    background: #f1efff;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 8px;
+    font-weight: 800;
+}
+
+.chat-messages {
+    padding: 20px;
+    min-height: 180px;
+    max-height: 300px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.bot-message,
+.user-message {
+    padding: 13px 16px;
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 85%;
+}
+
+.bot-message {
+    background: #f2f0ff;
+    align-self: flex-start;
+}
+
+.user-message {
+    background: var(--purple);
+    color: white;
+    align-self: flex-end;
+}
+
+.quick-questions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 0 20px 15px;
+}
+
+.quick-questions button {
+    border: 1px solid #e5e2f4;
+    background: white;
+    color: var(--purple);
+    padding: 9px 11px;
+    border-radius: 20px;
+    font-size: 9px;
+}
+
+.quick-questions button:hover {
+    background: #f2efff;
+}
+
+.chat-input {
+    display: flex;
+    padding: 15px;
+    gap: 10px;
+    border-top: 1px solid #eeeef4;
+}
+
+.chat-input input {
+    flex: 1;
+    border: 1px solid #eeeef4;
+    border-radius: 9px;
+    padding: 12px;
+    outline: none;
+    font-size: 11px;
+}
+
+.chat-input button {
+    height: 40px;
+    width: 43px;
+    border: none;
+    border-radius: 9px;
+    background: var(--purple);
+    color: white;
+    display: grid;
+    place-items: center;
+}
+
+
+/* =========================
+   SCAN AND PAY
+========================= */
+
+.scan-section {
+    background: #f0efff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.scan-steps {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.scan-steps div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.scan-steps span {
+    height: 32px;
+    width: 32px;
+    background: white;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    color: var(--purple);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.scan-steps strong {
+    font-size: 12px;
+}
+
+.scan-steps small {
+    font-size: 9px;
+    color: var(--gray);
+}
+
+.scan-box {
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px #6a5bb515;
+}
+
+.scanner-decoration {
+    width: 90px;
+    height: 90px;
+    border: 2px dashed #b5a9ff;
+    background: #f4f1ff;
+    color: var(--purple);
+    border-radius: 22px;
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    margin: 0 auto 20px;
+}
+
+.scan-box h3 {
+    font-size: 23px;
+}
+
+.scan-box > p {
+    font-size: 11px;
+    color: var(--gray);
+    margin: 10px 0 20px;
+}
+
+.scan-box button {
+    width: 100%;
+    background: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 14px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.scan-result {
+    background: #f5f3ff;
+    color: var(--purple);
+    font-size: 11px;
+    padding: 15px;
+    border-radius: 9px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-section {
+    background: white;
+}
+
+.about-card {
+    background: var(--dark);
+    color: white;
+    padding: 65px 8%;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.about-card h2 {
+    margin-top: 20px;
+}
+
+.about-card > p {
+    max-width: 650px;
+    margin: 20px auto 30px;
+    color: #b8bbcf;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.about-points {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.about-points div {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #0c1022;
+    color: white;
+    padding: 65px 8% 20px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-brand p {
+    color: #999eb7;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links strong {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-links span {
+    font-size: 11px;
+    color: #999eb7;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--green);
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff15;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #888da7;
+    font-size: 10px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .hero,
+    .section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero {
+        gap: 25px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .floating-one {
+        right: 0;
+    }
+
+    .floating-two {
+        left: 0;
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .navbar {
+        height: 70px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        box-shadow: 0 15px 25px #00000010;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-actions {
+        margin-left: auto;
+        margin-right: 15px;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 65px;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+    }
+
+    .dashboard-card {
+        width: 380px;
+    }
+
+    .stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .stat-item:nth-child(2) {
+        border: none;
+    }
+
+    .feature-grid,
+    .calculator-section,
+    .split-section,
+    .scan-section {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-section,
+    .split-section,
+    .scan-section {
+        gap: 45px;
+    }
+
+    .store-heading {
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .dashboard-card {
+        padding: 17px;
+    }
+
+    .floating-card {
+        padding: 10px;
+    }
+
+    .floating-one {
+        right: -5px;
+        top: 5px;
+    }
+
+    .floating-two {
+        left: -5px;
+        bottom: 5px;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    .calculator-box,
+    .split-calculator,
+    .scan-box {
+        padding: 20px;
+    }
+
+    .scan-steps {
+        gap: 12px;
+    }
+
+    .about-card {
+        padding: 45px 20px;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        line-height: 1.5;
+    }
+
+}
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <a href="#" class="logo">
+            <div class="logo-icon">F</div>
+            <span>fintech<span class="logo-light">smart</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#calculator">Smart Budget</a>
+            <a href="#shop">Smart Store</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-button" onclick="scrollToCart()">
+                <i data-lucide="shopping-bag"></i>
+                <span id="cartCount">0</span>
+            </button>
+
+            <a href="#shop" class="nav-cta">Explore Store ↗</a>
+        </div>
+
+        <button class="menu-button" id="menuButton">
+            <i data-lucide="menu"></i>
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                <span class="live-dot"></span>
+                THE FUTURE OF SMART SHOPPING
+            </div>
+
+            <h1>
+                Shopping smarter.<br>
+                Spending <span class="gradient-text">better.</span>
+            </h1>
+
+            <p class="hero-description">
+                Your money deserves a smarter shopping experience.
+                Discover intelligent budgeting, smarter deals and
+                effortless payments — all in one place.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#shop" class="primary-button">
+                    Start Shopping
+                    <i data-lucide="arrow-up-right"></i>
+                </a>
+
+                <a href="#features" class="secondary-button">
+                    Discover Features
+                    <i data-lucide="play-circle"></i>
+                </a>
+
+            </div>
+
+            <div class="hero-trust">
+
+                <div class="trust-avatars">
+                    <span>A</span>
+                    <span>R</span>
+                    <span>S</span>
+                    <span>+</span>
+                </div>
+
+                <div>
+                    <strong>Smart shopping starts here</strong>
+                    <small>Technology meets everyday spending</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HERO DASHBOARD -->
+
+        <div class="hero-visual">
+
+            <div class="visual-glow"></div>
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-top">
+
+                    <div>
+                        <span class="small-label">YOUR SMART WALLET</span>
+                        <h3>Financial overview</h3>
+                    </div>
+
+                    <div class="wallet-icon">
+                        <i data-lucide="wallet"></i>
+                    </div>
+
+                </div>
+
+
+                <div class="balance-card">
+
+                    <span>Available shopping budget</span>
+
+                    <h2>₹12,500</h2>
+
+                    <div class="balance-bottom">
+                        <span>Monthly budget</span>
+                        <span>65% available</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-stats">
+
+                    <div class="mini-stat">
+                        <div class="stat-icon green">
+                            <i data-lucide="trending-down"></i>
+                        </div>
+
+                        <span>Smart savings</span>
+                        <h3>₹2,450</h3>
+                        <small>Potential savings</small>
+                    </div>
+
+                    <div class="mini-stat">
+                        <div class="stat-icon purple">
+                            <i data-lucide="shopping-cart"></i>
+                        </div>
+
+                        <span>Smart purchases</span>
+                        <h3>08</h3>
+                        <small>This month</small>
+                    </div>
+
+                </div>
+
+
+                <div class="smart-tip">
+
+                    <div class="tip-icon">✦</div>
+
+                    <div>
+                        <strong>Your Smart Insight</strong>
+                        <p>You can save more by comparing prices before checkout.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="floating-card floating-one">
+                <span>✦</span>
+                <div>
+                    <strong>Smart Deal Found!</strong>
+                    <small>Save up to 20%</small>
+                </div>
+            </div>
+
+
+            <div class="floating-card floating-two">
+                <i data-lucide="shield-check"></i>
+                <div>
+                    <strong>Secure Shopping</strong>
+                    <small>Trust-first experience</small>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATS STRIP -->
+
+    <section class="stats-strip">
+
+        <div class="stat-item">
+            <h2>01</h2>
+            <p>Smart budgeting</p>
+        </div>
+
+        <div class="stat-item">
+            <h2>02</h2>
+            <p>Intelligent shopping</p>
+        </div>
+
+        <div class="stat-item">
+            <h2>03</h2>
+            <p>Flexible payments</p>
+        </div>
+
+        <div class="stat-item">
+            <h2>04</h2>
+            <p>Better decisions</p>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+
+    <section class="section features-section" id="features">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">WHAT MAKES US DIFFERENT</span>
+
+            <h2>
+                More than shopping.<br>
+                <span class="gradient-text">A smarter experience.</span>
+            </h2>
+
+            <p>
+                We combine financial technology with smart retail
+                to make every purchase more meaningful.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card feature-large">
+
+                <div class="feature-icon purple-bg">
+                    <i data-lucide="calculator"></i>
+                </div>
+
+                <span class="feature-number">01 / SMART FINANCE</span>
+
+                <h3>Know before<br>you spend.</h3>
+
+                <p>
+                    Calculate your affordability before making a
+                    purchase. Understand what fits your budget.
+                </p>
+
+                <a href="#calculator">Try Smart Calculator ↗</a>
+
+                <div class="feature-decoration">₹</div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon green-bg">
+                    <i data-lucide="scan-line"></i>
+                </div>
+
+                <span class="feature-number">02 / SMART RETAIL</span>
+
+                <h3>Scan. Walk.<br>Pay.</h3>
+
+                <p>
+                    Explore a faster checkout experience with
+                    our scan-and-pay demo.
+                </p>
+
+                <a href="#scan">Explore feature ↗</a>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon orange-bg">
+                    <i data-lucide="users"></i>
+                </div>
+
+                <span class="feature-number">03 / GROUP PAYMENTS</span>
+
+                <h3>Split it.<br>Share it.</h3>
+
+                <p>
+                    Divide shopping expenses between friends
+                    and calculate individual contributions.
+                </p>
+
+                <a href="#split">Try split calculator ↗</a>
+
+            </div>
+
+
+            <div class="feature-card feature-dark">
+
+                <div class="feature-icon dark-icon">
+                    <i data-lucide="bot"></i>
+                </div>
+
+                <span class="feature-number">04 / SMART ASSISTANT</span>
+
+                <h3>Your personal<br>deal negotiator.</h3>
+
+                <p>
+                    Get instant demo suggestions and discover
+                    smarter ways to save money.
+                </p>
+
+                <a href="#negotiator">Meet your assistant ↗</a>
+
+                <div class="dark-decoration">AI</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AFFORDABILITY CALCULATOR -->
+
+    <section class="section calculator-section" id="calculator">
+
+        <div class="calculator-info">
+
+            <span class="eyebrow">SMART MONEY DECISIONS</span>
+
+            <h2>
+                Can you afford it?<br>
+                <span class="gradient-text">Let's find out.</span>
+            </h2>
+
+            <p>
+                Don't let impulse buying control your finances.
+                Enter your budget and purchase amount to get
+                an instant affordability estimate.
+            </p>
+
+            <div class="calculator-points">
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Instant calculation
+                </div>
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Budget-friendly insights
+                </div>
+
+                <div>
+                    <i data-lucide="check-circle"></i>
+                    Smarter spending decisions
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="calculator-box">
+
+            <div class="calculator-header">
+                <div>
+                    <span class="small-label">SMART AFFORDABILITY</span>
+                    <h3>Purchase checker</h3>
+                </div>
+
+                <div class="calculator-icon">
+                    <i data-lucide="chart-no-axes-combined"></i>
+                </div>
+            </div>
+
+
+            <label for="budget">Your available budget (₹)</label>
+            <input type="number" id="budget" placeholder="e.g. 10000" min="0">
+
+
+            <label for="purchase">Product price (₹)</label>
+            <input type="number" id="purchase" placeholder="e.g. 2500" min="0">
+
+
+            <button class="calculate-button" onclick="checkAffordability()">
+                Check Affordability
+                <i data-lucide="arrow-right"></i>
+            </button>
+
+
+            <div class="calculator-result" id="calculatorResult">
+
+                <div class="result-icon">✦</div>
+
+                <h3>Your result will appear here</h3>
+
+                <p>Enter your details to get a smart spending insight.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SMART STORE -->
+
+    <section class="section store-section" id="shop">
+
+        <div class="store-heading">
+
+            <div>
+                <span class="eyebrow">CURATED FOR SMART BUYERS</span>
+
+                <h2>
+                    Discover your <span class="gradient-text">smart picks.</span>
+                </h2>
+
+                <p>Explore products and add your favourites to your cart.</p>
+            </div>
+
+            <div class="store-badge">
+                <i data-lucide="sparkles"></i>
+                Smart Store Demo
+            </div>
+
+        </div>
+
+
+        <div class="product-grid" id="productGrid">
+
+
+            <div class="product-card">
+
+                <div class="product-image product-purple">
+                    <span class="product-tag">POPULAR</span>
+                    <div class="product-emoji">🎧</div>
+                </div>
+
+                <div class="product-details">
+                    <span class="product-category">TECHNOLOGY</span>
+                    <h3>Wireless Headphones</h3>
+
+                    <div class="product-price">
+                        <strong>₹1,999</strong>
+                        <del>₹2,499</del>
+                    </div>
+
+                    <button onclick="addToCart('Wireless Headphones',1999)">
+                        Add to Cart +
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image product-green">
+                    <span class="product-tag">BEST VALUE</span>
+                    <div class="product-emoji">⌚</div>
+                </div>
+
+                <div class="product-details">
+                    <span class="product-category">ACCESSORIES</span>
+                    <h3>Smart Watch</h3>
+
+                    <div class="product-price">
+                        <strong>₹2,499</strong>
+                        <del>₹3,199</del>
+                    </div>
+
+                    <button onclick="addToCart('Smart Watch',2499)">
+                        Add to Cart +
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image product-orange">
+                    <span class="product-tag">TRENDING</span>
+                    <div class="product-emoji">🎒</div>
+                </div>
+
+                <div class="product-details">
+                    <span class="product-category">LIFESTYLE</span>
+                    <h3>Everyday Backpack</h3>
+
+                    <div class="product-price">
+                        <strong>₹1,299</strong>
+                        <del>₹1,699</del>
+                    </div>
+
+                    <button onclick="addToCart('Everyday Backpack',1299)">
+                        Add to Cart +
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image product-blue">
+                    <span class="product-tag">SMART PICK</span>
+                    <div class="product-emoji">🔊</div>
+                </div>
+
+                <div class="product-details">
+                    <span class="product-category">GADGETS</span>
+                    <h3>Mini Bluetooth Speaker</h3>
+
+                    <div class="product-price">
+                        <strong>₹899</strong>
+                        <del>₹1,199</del>
+                    </div>
+
+                    <button onclick="addToCart('Bluetooth Speaker',899)">
+                        Add to Cart +
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CART -->
+
+        <div class="cart-panel" id="cart">
+
+            <div class="cart-heading">
+                <div>
+                    <span class="eyebrow">YOUR SELECTION</span>
+                    <h3>Shopping Cart</h3>
+                </div>
+
+                <i data-lucide="shopping-basket"></i>
+            </div>
+
+            <div id="cartItems">
+                <p class="empty-cart">Your cart is empty. Add something smart!</p>
+            </div>
+
+            <div class="cart-total">
+                <span>Total Amount</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <button class="checkout-button" onclick="checkout()">
+                Proceed to Checkout →
+            </button>
+
+            <p class="demo-note">
+                Demo checkout only. No real payment is processed.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SPLIT PAYMENT -->
+
+    <section class="section split-section" id="split">
+
+        <div class="split-visual">
+
+            <div class="split-card">
+
+                <div class="split-card-top">
+                    <span>GROUP EXPENSE</span>
+                    <i data-lucide="users"></i>
+                </div>
+
+                <h2>₹4,000</h2>
+
+                <p>Total shopping expense</p>
+
+                <div class="people-list">
+
+                    <div class="person">
+                        <span class="person-avatar avatar-one">A</span>
+                        <span>Person 1</span>
+                        <strong>₹1,000</strong>
+                    </div>
+
+                    <div class="person">
+                        <span class="person-avatar avatar-two">B</span>
+                        <span>Person 2</span>
+                        <strong>₹1,000</strong>
+                    </div>
+
+                    <div class="person">
+                        <span class="person-avatar avatar-three">C</span>
+                        <span>Person 3</span>
+                        <strong>₹1,000</strong>
+                    </div>
+
+                    <div class="person">
+                        <span class="person-avatar avatar-four">D</span>
+                        <span>Person 4</span>
+                        <strong>₹1,000</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="split-info">
+
+            <span class="eyebrow">SHARE THE SPENDING</span>
+
+            <h2>
+                Shopping together.<br>
+                <span class="gradient-text">Paying separately.</span>
+            </h2>
+
+            <p>
+                Shopping with friends? No need to calculate
+                everyone's share manually. Just enter the
+                total amount and number of people.
+            </p>
+
+
+            <div class="split-calculator">
+
+                <label for="totalBill">Total shopping amount (₹)</label>
+                <input type="number" id="totalBill" placeholder="Enter total amount">
+
+                <label for="peopleCount">Number of people</label>
+                <input type="number" id="peopleCount" placeholder="Enter number of people" min="1">
+
+                <button onclick="splitPayment()">
+                    Split Payment
+                    <i data-lucide="arrow-right"></i>
+                </button>
+
+                <div class="split-result" id="splitResult">
+                    Your result will appear here.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRICE NEGOTIATOR -->
+
+    <section class="section negotiator-section" id="negotiator">
+
+        <div class="negotiator-heading">
+
+            <span class="eyebrow">MEET YOUR SMART ASSISTANT</span>
+
+            <h2>
+                Better deals.<br>
+                <span class="gradient-text">Smarter decisions.</span>
+            </h2>
+
+            <p>
+                Your demo AI-style shopping assistant helps you
+                think about discounts, prices and savings.
+            </p>
+
+        </div>
+
+
+        <div class="chat-box">
+
+            <div class="chat-header">
+
+                <div class="bot-avatar">
+                    <i data-lucide="bot"></i>
+                </div>
+
+                <div>
+                    <strong>SmartDeal Assistant</strong>
+                    <small><span class="live-dot"></span> Demo assistant online</small>
+                </div>
+
+                <span class="bot-label">SMART AI</span>
+
+            </div>
+
+
+            <div class="chat-messages" id="chatMessages">
+
+                <div class="bot-message">
+                    Hey there! 👋 I'm your SmartDeal Assistant.
+                    Tell me a product price and I'll help you
+                    explore possible savings.
+                </div>
+
+            </div>
+
+
+            <div class="quick-questions">
+
+                <button onclick="sendSuggestion('How can I save money while shopping?')">
+                    How can I save?
+                </button>
+
+                <button onclick="sendSuggestion('Suggest a smart shopping tip')">
+                    Shopping tips
+                </button>
+
+                <button onclick="sendSuggestion('Tell me about discounts')">
+                    Discounts
+                </button>
+
+            </div>
+
+
+            <div class="chat-input">
+
+                <input type="text" id="userMessage"
+                    placeholder="Ask your SmartDeal Assistant...">
+
+                <button onclick="sendMessage()">
+                    <i data-lucide="send"></i>
+                </button>
+
+            </div>
+
+            <p class="demo-note">
+                This is a rule-based JavaScript demo, not a live AI service.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SCAN AND PAY -->
+
+    <section class="section scan-section" id="scan">
+
+        <div class="scan-content">
+
+            <span class="eyebrow">THE NEXT GENERATION OF RETAIL</span>
+
+            <h2>
+                Scan it.<br>
+                <span class="gradient-text">Own it. Pay smart.</span>
+            </h2>
+
+            <p>
+                Experience a simplified scan-and-pay concept.
+                Scan a product barcode using your device camera
+                where supported, or try our demo product code.
+            </p>
+
+            <div class="scan-steps">
+
+                <div>
+                    <span>01</span>
+                    <strong>Scan</strong>
+                    <small>Identify your product</small>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <strong>Review</strong>
+                    <small>Check your cart</small>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <strong>Pay</strong>
+                    <small>Experience checkout</small>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="scan-box">
+
+            <div class="scanner-decoration">
+                <i data-lucide="scan-line"></i>
+            </div>
+
+            <h3>Smart Scan Station</h3>
+
+            <p>Enter the demo product code below.</p>
+
+            <input type="text" id="scanCode" placeholder="Try code: SMART01">
+
+            <button onclick="scanProduct()">
+                <i data-lucide="scan"></i>
+                Scan Product
+            </button>
+
+            <div id="scanResult" class="scan-result">
+                Waiting for product scan...
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section about-section" id="about">
+
+        <div class="about-card">
+
+            <span class="eyebrow">OUR VISION</span>
+
+            <h2>
+                Making every purchase<br>
+                a <span class="gradient-text">smarter decision.</span>
+            </h2>
+
+            <p>
+                Fintech Smart Stores is a concept that brings
+                financial awareness and smart retail together.
+                Our goal is to make shopping more transparent,
+                affordable and convenient.
+            </p>
+
+            <div class="about-points">
+
+                <div>
+                    <i data-lucide="shield-check"></i>
+                    Security First
+                </div>
+
+                <div>
+                    <i data-lucide="zap"></i>
+                    Simple Experience
+                </div>
+
+                <div>
+                    <i data-lucide="smartphone"></i>
+                    Mobile Friendly
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    <div class="logo-icon">F</div>
+                    <span>fintech<span class="logo-light">smart</span></span>
+                </a>
+
+                <p>
+                    Shop Smart. Spend Smart.<br>
+                    Grow Smarter.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+                <strong>Explore</strong>
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#shop">Smart Store</a>
+            </div>
+
+
+            <div class="footer-links">
+                <strong>Tools</strong>
+                <a href="#calculator">Budget Calculator</a>
+                <a href="#split">Split Payment</a>
+                <a href="#negotiator">Smart Assistant</a>
+            </div>
+
+
+            <div class="footer-links">
+                <strong>Project</strong>
+                <a href="#about">About Us</a>
+                <a href="#scan">Scan & Pay</a>
+                <span>Academic Demo</span>
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>© 2026 Fintech Smart Stores. All rights reserved.</span>
+
+            <span>Designed for smarter shopping ✦</span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+    <script>
+        lucide.createIcons();
+    script
+<body>
+html
